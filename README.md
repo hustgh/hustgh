@@ -1,3 +1,5 @@
+![Hui Gan 甘辉 — Dermatology · Allergy · Type 2 Inflammation](banner.png)
+
 # Hui Gan （甘辉）
 
 Dermatologist (MD, PhD) at Zhongnan Hospital of Wuhan University, Wuhan, China, with a background in respiratory and tuberculosis medicine and allergology.
